@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "d6dfd0159ce8cb9726e79363bc37bc0d442066429d3befe4209100cc39cdecfe",
+  "bench": "readmapping",
+  "provenance": {
+    "backend": "agy",
+    "cli_version": "1.5.12",
+    "development_id": "20261120T182225529713_readmapping_agy_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "0f85c752a934a5713de38bd0936a9085f1e5f8e0c35ba0188e454d86423140dc",
+    "mode": "agent",
+    "model": "gemini-4-neon-xhigh",
+    "original_receipt_sha256": "42eb760fa4dbd9e3ff32b94b0d5ee2d4d06bf842af71d876742a9b84a0254510",
+    "prompt_sha256": "fb024734459c96dae78d818582ddd9362952db631bb460460e89e5118e50e532",
+    "reasoning_effort": null
+  },
+  "schema_version": 1,
+  "software": "SkeinMap"
+}
